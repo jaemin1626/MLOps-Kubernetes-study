@@ -12,19 +12,19 @@ Kubernetes의 여러 프로그램은 API에 기록한 상태를 매개로 협력
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [Container Orchestration의 필요성](chapter-01/README.md) | 복구의 기준 · 배치와 복구의 의존성 |
-| 02 | [Kubernetes의 개념](chapter-02/README.md) | 선언과 실행의 시차 · 객체 사이의 느슨한 결합 |
-| 03 | [Kubernetes와 K3s](chapter-03/README.md) | Server와 Agent · 배포판에서 달라지는 범위 |
-| 04 | [Cluster와 Node](chapter-04/README.md) | 등록과 배치 가능성 · 하트비트의 의미 |
-| 05 | [Control Plane과 Worker Node](chapter-05/README.md) | 제어 연결이 끊겼을 때 · 고가용성의 두 축 |
-| 06 | [API Server](chapter-06/README.md) | 요청 처리의 범위 · 동시 변경의 처리 |
-| 07 | [etcd와 클러스터 상태 저장](chapter-07/README.md) | 정족수와 복구 범위 · 상태 저장소의 부하 |
-| 08 | [Scheduler](chapter-08/README.md) | 필터링과 점수화 · 배정 이후의 변화 |
-| 09 | [Controller Manager](chapter-09/README.md) | 소유 관계 · 서로 다른 조정 속도 |
-| 10 | [kubelet](chapter-10/README.md) | 실행 실패의 위치 · 상태 보고의 한계 |
-| 11 | [kube-proxy](chapter-11/README.md) | 제어와 전달의 분리 · 서비스 이름과의 관계 |
-| 12 | [Container Runtime Interface](chapter-12/README.md) | Pod 샌드박스 · CRI와 OCI |
-| 13 | [Desired State와 Reconciliation](chapter-13/README.md) | 중복 처리의 안전성 · 실패를 다루는 주기 |
+| 01 | [Container Orchestration의 필요성](Chapter%201.%20-%20Container%20Orchestration의%20필요성/README.md) | 복구의 기준 · 배치와 복구의 의존성 |
+| 02 | [Kubernetes의 개념](Chapter%202.%20-%20Kubernetes의%20개념/README.md) | 선언과 실행의 시차 · 객체 사이의 느슨한 결합 |
+| 03 | [Kubernetes와 K3s](Chapter%203.%20-%20Kubernetes와%20K3s/README.md) | Server와 Agent · 배포판에서 달라지는 범위 |
+| 04 | [Cluster와 Node](Chapter%204.%20-%20Cluster와%20Node/README.md) | 등록과 배치 가능성 · 하트비트의 의미 |
+| 05 | [Control Plane과 Worker Node](Chapter%205.%20-%20Control%20Plane과%20Worker%20Node/README.md) | 제어 연결이 끊겼을 때 · 고가용성의 두 축 |
+| 06 | [API Server](Chapter%206.%20-%20API%20Server/README.md) | 요청 처리의 범위 · 동시 변경의 처리 |
+| 07 | [etcd와 클러스터 상태 저장](Chapter%207.%20-%20etcd와%20클러스터%20상태%20저장/README.md) | 정족수와 복구 범위 · 상태 저장소의 부하 |
+| 08 | [Scheduler](Chapter%208.%20-%20Scheduler/README.md) | 필터링과 점수화 · 배정 이후의 변화 |
+| 09 | [Controller Manager](Chapter%209.%20-%20Controller%20Manager/README.md) | 소유 관계 · 서로 다른 조정 속도 |
+| 10 | [kubelet](Chapter%2010.%20-%20kubelet/README.md) | 실행 실패의 위치 · 상태 보고의 한계 |
+| 11 | [kube-proxy](Chapter%2011.%20-%20kube-proxy/README.md) | 제어와 전달의 분리 · 서비스 이름과의 관계 |
+| 12 | [Container Runtime Interface](Chapter%2012.%20-%20Container%20Runtime%20Interface/README.md) | Pod 샌드박스 · CRI와 OCI |
+| 13 | [Desired State와 Reconciliation](Chapter%2013.%20-%20Desired%20State와%20Reconciliation/README.md) | 중복 처리의 안전성 · 실패를 다루는 주기 |
 
 ## 참고 자료
 

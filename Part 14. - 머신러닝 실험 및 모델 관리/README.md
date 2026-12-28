@@ -12,16 +12,16 @@
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [Experiment Tracking](chapter-01/README.md) | 비교 가능성 · 지표의 누락과 실패 기록 |
-| 02 | [Experiment, Run, Trial](chapter-02/README.md) | 후보와 시도의 관계 · 재시도와 새로운 가설 |
-| 03 | [Parameter와 Metric](chapter-03/README.md) | 시간축과 집계 단위 · 집계 방식의 차이 |
-| 04 | [Artifact와 Checkpoint](chapter-04/README.md) | 최고 성능과 최신 상태 · 복구 가능성의 검증 |
-| 05 | [Dataset Versioning](chapter-05/README.md) | 스냅샷과 파일 목록 · 분할의 고정 |
-| 06 | [Model Registry](chapter-06/README.md) | 승인과 실제 배포 · 삭제와 역참조 |
-| 07 | [Model Lineage](chapter-07/README.md) | 순방향과 역방향 추적 · 재사용과 파생의 구분 |
-| 08 | [MLflow Architecture](chapter-08/README.md) | 메타데이터와 파일의 경로 · 실행과 모델의 연결 |
-| 09 | [ClearML Architecture](chapter-09/README.md) | 기록과 원격 실행 · 대기와 실행의 분리 |
-| 10 | [MLflow와 ClearML 비교](chapter-10/README.md) | 통합에서의 선택 기준 · 공통 식별자 |
+| 01 | [Experiment Tracking](Chapter%201.%20-%20Experiment%20Tracking/README.md) | 비교 가능성 · 지표의 누락과 실패 기록 |
+| 02 | [Experiment, Run, Trial](Chapter%202.%20-%20Experiment,%20Run,%20Trial/README.md) | 후보와 시도의 관계 · 재시도와 새로운 가설 |
+| 03 | [Parameter와 Metric](Chapter%203.%20-%20Parameter와%20Metric/README.md) | 시간축과 집계 단위 · 집계 방식의 차이 |
+| 04 | [Artifact와 Checkpoint](Chapter%204.%20-%20Artifact와%20Checkpoint/README.md) | 최고 성능과 최신 상태 · 복구 가능성의 검증 |
+| 05 | [Dataset Versioning](Chapter%205.%20-%20Dataset%20Versioning/README.md) | 스냅샷과 파일 목록 · 분할의 고정 |
+| 06 | [Model Registry](Chapter%206.%20-%20Model%20Registry/README.md) | 승인과 실제 배포 · 삭제와 역참조 |
+| 07 | [Model Lineage](Chapter%207.%20-%20Model%20Lineage/README.md) | 순방향과 역방향 추적 · 재사용과 파생의 구분 |
+| 08 | [MLflow Architecture](Chapter%208.%20-%20MLflow%20Architecture/README.md) | 메타데이터와 파일의 경로 · 실행과 모델의 연결 |
+| 09 | [ClearML Architecture](Chapter%209.%20-%20ClearML%20Architecture/README.md) | 기록과 원격 실행 · 대기와 실행의 분리 |
+| 10 | [MLflow와 ClearML 비교](Chapter%2010.%20-%20MLflow와%20ClearML%20비교/README.md) | 통합에서의 선택 기준 · 공통 식별자 |
 
 ## 참고 자료
 

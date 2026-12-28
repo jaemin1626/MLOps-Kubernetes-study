@@ -12,19 +12,19 @@
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [운영체제와 프로세스](chapter-01/README.md) | 커널과 사용자 공간 · 프로세스와 스레드 |
-| 02 | [가상화의 개념](chapter-02/README.md) | 추상화와 자원 보장 · 장치 가상화 |
-| 03 | [Virtual Machine과 Hypervisor](chapter-03/README.md) | 격리 경계의 선택 · 부팅과 시작 |
-| 04 | [Container와 Containerization](chapter-04/README.md) | 이식성의 범위 · 패키징 경계 |
-| 05 | [Linux Namespace와 cgroups](chapter-05/README.md) | 관찰 범위와 사용 한도 · 계층적 제한 |
-| 06 | [Docker Architecture](chapter-06/README.md) | 어느 호스트에서 실행되는가 · 빌드와 실행의 분리 |
-| 07 | [Dockerfile과 Docker Image](chapter-07/README.md) | 빌드와 실행의 시간 차이 · 변경되는 계층의 순서 |
-| 08 | [Image Layer와 파일시스템](chapter-08/README.md) | 처음 수정할 때의 비용 · 삭제 표시 |
-| 09 | [Container Network](chapter-09/README.md) | 포트 게시와 내부 수신 · 이름 해석의 위치 |
-| 10 | [Volume과 Bind Mount](chapter-10/README.md) | 권한과 경로 해석 · 데이터 이동 |
-| 11 | [Container Registry와 Harbor](chapter-11/README.md) | 태그와 다이제스트 · 접근 주체 |
-| 12 | [OCI, containerd, runc](chapter-12/README.md) | 실행 이후의 관리 · 이미지 저장소와 관리 소켓 |
-| 13 | [NVIDIA Container Toolkit](chapter-13/README.md) | 장치 선택과 실행 준비 · 사용 가능한 장치의 범위 |
+| 01 | [운영체제와 프로세스](Chapter%201.%20-%20운영체제와%20프로세스/README.md) | 커널과 사용자 공간 · 프로세스와 스레드 |
+| 02 | [가상화의 개념](Chapter%202.%20-%20가상화의%20개념/README.md) | 추상화와 자원 보장 · 장치 가상화 |
+| 03 | [Virtual Machine과 Hypervisor](Chapter%203.%20-%20Virtual%20Machine과%20Hypervisor/README.md) | 격리 경계의 선택 · 부팅과 시작 |
+| 04 | [Container와 Containerization](Chapter%204.%20-%20Container와%20Containerization/README.md) | 이식성의 범위 · 패키징 경계 |
+| 05 | [Linux Namespace와 cgroups](Chapter%205.%20-%20Linux%20Namespace와%20cgroups/README.md) | 관찰 범위와 사용 한도 · 계층적 제한 |
+| 06 | [Docker Architecture](Chapter%206.%20-%20Docker%20Architecture/README.md) | 어느 호스트에서 실행되는가 · 빌드와 실행의 분리 |
+| 07 | [Dockerfile과 Docker Image](Chapter%207.%20-%20Dockerfile과%20Docker%20Image/README.md) | 빌드와 실행의 시간 차이 · 변경되는 계층의 순서 |
+| 08 | [Image Layer와 파일시스템](Chapter%208.%20-%20Image%20Layer와%20파일시스템/README.md) | 처음 수정할 때의 비용 · 삭제 표시 |
+| 09 | [Container Network](Chapter%209.%20-%20Container%20Network/README.md) | 포트 게시와 내부 수신 · 이름 해석의 위치 |
+| 10 | [Volume과 Bind Mount](Chapter%2010.%20-%20Volume과%20Bind%20Mount/README.md) | 권한과 경로 해석 · 데이터 이동 |
+| 11 | [Container Registry와 Harbor](Chapter%2011.%20-%20Container%20Registry와%20Harbor/README.md) | 태그와 다이제스트 · 접근 주체 |
+| 12 | [OCI, containerd, runc](Chapter%2012.%20-%20OCI,%20containerd,%20runc/README.md) | 실행 이후의 관리 · 이미지 저장소와 관리 소켓 |
+| 13 | [NVIDIA Container Toolkit](Chapter%2013.%20-%20NVIDIA%20Container%20Toolkit/README.md) | 장치 선택과 실행 준비 · 사용 가능한 장치의 범위 |
 
 ## 참고 자료
 

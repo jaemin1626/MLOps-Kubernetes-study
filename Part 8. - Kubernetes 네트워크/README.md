@@ -12,19 +12,19 @@ Pod 연결, 내부 서비스, 외부 진입점과 접근 정책 순으로 읽으
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [Kubernetes Network Model](chapter-01/README.md) | 주소 공간의 구분 · 같은 Pod 안의 통신 |
-| 02 | [Pod IP와 Node IP](chapter-02/README.md) | 교체 이후의 주소 · 주소의 관측 위치 |
-| 03 | [CNI](chapter-03/README.md) | 노드를 가로지르는 전달 · 데이터 경로와 정책 |
-| 04 | [Service](chapter-04/README.md) | 서비스가 필요한 통신 방향 · 선택 조건이 없는 구성 |
-| 05 | [ClusterIP](chapter-05/README.md) | 일반 서비스와 헤드리스 서비스 · 가상 주소의 수명 |
-| 06 | [NodePort](chapter-06/README.md) | 노드 포트와 대상 포트 · 연결 경로의 차이 |
-| 07 | [LoadBalancer](chapter-07/README.md) | 주소 할당과 도달 가능성 · 관리되는 외부 자원 |
-| 08 | [EndpointSlice](chapter-08/README.md) | 대상이 사라지는 시점 · 분산된 목록 읽기 |
-| 09 | [CoreDNS](chapter-09/README.md) | DNS 성공과 접속 성공 · 캐시와 변경 지연 |
-| 10 | [kube-proxy와 패킷 전달](chapter-10/README.md) | 분배 단위 · 주소 변환과 원래 클라이언트 |
-| 11 | [Ingress와 Ingress Controller](chapter-11/README.md) | 규칙과 처리기의 관계 · 기본 경로의 처리 |
-| 12 | [Gateway API](chapter-12/README.md) | 관리 권한의 분리 · 경로 수락 상태 |
-| 13 | [NetworkPolicy](chapter-13/README.md) | 양쪽 방향의 허용 조건 · 정책이 보는 대상 |
+| 01 | [Kubernetes Network Model](Chapter%201.%20-%20Kubernetes%20Network%20Model/README.md) | 주소 공간의 구분 · 같은 Pod 안의 통신 |
+| 02 | [Pod IP와 Node IP](Chapter%202.%20-%20Pod%20IP와%20Node%20IP/README.md) | 교체 이후의 주소 · 주소의 관측 위치 |
+| 03 | [CNI](Chapter%203.%20-%20CNI/README.md) | 노드를 가로지르는 전달 · 데이터 경로와 정책 |
+| 04 | [Service](Chapter%204.%20-%20Service/README.md) | 서비스가 필요한 통신 방향 · 선택 조건이 없는 구성 |
+| 05 | [ClusterIP](Chapter%205.%20-%20ClusterIP/README.md) | 일반 서비스와 헤드리스 서비스 · 가상 주소의 수명 |
+| 06 | [NodePort](Chapter%206.%20-%20NodePort/README.md) | 노드 포트와 대상 포트 · 연결 경로의 차이 |
+| 07 | [LoadBalancer](Chapter%207.%20-%20LoadBalancer/README.md) | 주소 할당과 도달 가능성 · 관리되는 외부 자원 |
+| 08 | [EndpointSlice](Chapter%208.%20-%20EndpointSlice/README.md) | 대상이 사라지는 시점 · 분산된 목록 읽기 |
+| 09 | [CoreDNS](Chapter%209.%20-%20CoreDNS/README.md) | DNS 성공과 접속 성공 · 캐시와 변경 지연 |
+| 10 | [kube-proxy와 패킷 전달](Chapter%2010.%20-%20kube-proxy와%20패킷%20전달/README.md) | 분배 단위 · 주소 변환과 원래 클라이언트 |
+| 11 | [Ingress와 Ingress Controller](Chapter%2011.%20-%20Ingress와%20Ingress%20Controller/README.md) | 규칙과 처리기의 관계 · 기본 경로의 처리 |
+| 12 | [Gateway API](Chapter%2012.%20-%20Gateway%20API/README.md) | 관리 권한의 분리 · 경로 수락 상태 |
+| 13 | [NetworkPolicy](Chapter%2013.%20-%20NetworkPolicy/README.md) | 양쪽 방향의 허용 조건 · 정책이 보는 대상 |
 
 ## 참고 자료
 

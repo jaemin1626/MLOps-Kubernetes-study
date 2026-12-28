@@ -12,17 +12,17 @@
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [ConfigMap](chapter-01/README.md) | 설정이 바뀌는 시점 · 설정과 결과 파일 |
-| 02 | [Secret](chapter-02/README.md) | 배포와 교체 · 읽기 권한의 간접 경로 |
-| 03 | [Environment Variable](chapter-03/README.md) | 프로세스 시작 시점의 값 · 환경 변수와 파일의 선택 |
-| 04 | [Volume과 VolumeMount](chapter-04/README.md) | 임시 데이터의 공유 · 하위 경로 연결 |
-| 05 | [PersistentVolume](chapter-05/README.md) | 사용 종료 후의 상태 · 저장 용량과 성능 |
-| 06 | [PersistentVolumeClaim](chapter-06/README.md) | 연결과 배치 위치 · 요청과 실사용량 |
-| 07 | [StorageClass](chapter-07/README.md) | 즉시 생성과 지연 생성 · 기본 클래스 |
-| 08 | [CSI](chapter-08/README.md) | 제어 측과 노드 측 · 저장소 기능 탐색 |
-| 09 | [NAS와 NFS](chapter-09/README.md) | 작은 파일과 동시 접근 · 장애의 전파 |
-| 10 | [Object Storage](chapter-10/README.md) | 데이터셋 게시 절차 · 버전과 삭제 |
-| 11 | [데이터 영속성과 저장소 생명주기](chapter-11/README.md) | 복구 시점과 복구 시간 · 복구 검증 |
+| 01 | [ConfigMap](Chapter%201.%20-%20ConfigMap/README.md) | 설정이 바뀌는 시점 · 설정과 결과 파일 |
+| 02 | [Secret](Chapter%202.%20-%20Secret/README.md) | 배포와 교체 · 읽기 권한의 간접 경로 |
+| 03 | [Environment Variable](Chapter%203.%20-%20Environment%20Variable/README.md) | 프로세스 시작 시점의 값 · 환경 변수와 파일의 선택 |
+| 04 | [Volume과 VolumeMount](Chapter%204.%20-%20Volume과%20VolumeMount/README.md) | 임시 데이터의 공유 · 하위 경로 연결 |
+| 05 | [PersistentVolume](Chapter%205.%20-%20PersistentVolume/README.md) | 사용 종료 후의 상태 · 저장 용량과 성능 |
+| 06 | [PersistentVolumeClaim](Chapter%206.%20-%20PersistentVolumeClaim/README.md) | 연결과 배치 위치 · 요청과 실사용량 |
+| 07 | [StorageClass](Chapter%207.%20-%20StorageClass/README.md) | 즉시 생성과 지연 생성 · 기본 클래스 |
+| 08 | [CSI](Chapter%208.%20-%20CSI/README.md) | 제어 측과 노드 측 · 저장소 기능 탐색 |
+| 09 | [NAS와 NFS](Chapter%209.%20-%20NAS와%20NFS/README.md) | 작은 파일과 동시 접근 · 장애의 전파 |
+| 10 | [Object Storage](Chapter%2010.%20-%20Object%20Storage/README.md) | 데이터셋 게시 절차 · 버전과 삭제 |
+| 11 | [데이터 영속성과 저장소 생명주기](Chapter%2011.%20-%20데이터%20영속성과%20저장소%20생명주기/README.md) | 복구 시점과 복구 시간 · 복구 검증 |
 
 ## 참고 자료
 

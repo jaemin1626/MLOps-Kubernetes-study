@@ -12,19 +12,19 @@
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [네트워크의 기본 개념](chapter-01/README.md) | 대역폭과 지연 시간 · 연결성의 방향 |
-| 02 | [OSI 7계층과 TCP/IP 모델](chapter-02/README.md) | 계층 경계와 캡슐화 · 계층별 장애의 범위 |
-| 03 | [IP Address와 Subnet](chapter-03/README.md) | 주소 블록의 크기 · 주소와 장비의 대응 |
-| 04 | [MAC Address와 ARP](chapter-04/README.md) | 다른 서브넷으로 보낼 때 · 브로드캐스트의 경계 |
-| 05 | [Routing과 Gateway](chapter-05/README.md) | 기본 경로와 반환 경로 · 직접 연결과 기본 게이트웨이 |
-| 06 | [Port](chapter-06/README.md) | 수신 범위 · TCP 연결의 식별 |
-| 07 | [TCP와 UDP](chapter-07/README.md) | 손실과 지연의 관계 · 흐름 제어와 혼잡 제어 |
-| 08 | [Socket](chapter-08/README.md) | 버퍼와 흐름 제어 · 연결 종료의 해석 |
-| 09 | [Packet과 데이터 송수신 과정](chapter-09/README.md) | 패킷 경계와 메시지 경계 · 문자 인코딩의 경계 |
-| 10 | [DNS](chapter-10/README.md) | 레코드와 캐시 · 이름과 포트의 독립성 |
-| 11 | [NAT와 Port Forwarding](chapter-11/README.md) | 연결 추적 · 매핑의 수명 |
-| 12 | [Proxy와 Reverse Proxy](chapter-12/README.md) | 주소 전달과 신뢰 범위 · 연결 풀 |
-| 13 | [Load Balancing](chapter-13/README.md) | 균등 분배와 실제 부하 · 세션 고정 |
+| 01 | [네트워크의 기본 개념](Chapter%201.%20-%20네트워크의%20기본%20개념/README.md) | 대역폭과 지연 시간 · 연결성의 방향 |
+| 02 | [OSI 7계층과 TCP/IP 모델](Chapter%202.%20-%20OSI%207계층과%20TCP-IP%20모델/README.md) | 계층 경계와 캡슐화 · 계층별 장애의 범위 |
+| 03 | [IP Address와 Subnet](Chapter%203.%20-%20IP%20Address와%20Subnet/README.md) | 주소 블록의 크기 · 주소와 장비의 대응 |
+| 04 | [MAC Address와 ARP](Chapter%204.%20-%20MAC%20Address와%20ARP/README.md) | 다른 서브넷으로 보낼 때 · 브로드캐스트의 경계 |
+| 05 | [Routing과 Gateway](Chapter%205.%20-%20Routing과%20Gateway/README.md) | 기본 경로와 반환 경로 · 직접 연결과 기본 게이트웨이 |
+| 06 | [Port](Chapter%206.%20-%20Port/README.md) | 수신 범위 · TCP 연결의 식별 |
+| 07 | [TCP와 UDP](Chapter%207.%20-%20TCP와%20UDP/README.md) | 손실과 지연의 관계 · 흐름 제어와 혼잡 제어 |
+| 08 | [Socket](Chapter%208.%20-%20Socket/README.md) | 버퍼와 흐름 제어 · 연결 종료의 해석 |
+| 09 | [Packet과 데이터 송수신 과정](Chapter%209.%20-%20Packet과%20데이터%20송수신%20과정/README.md) | 패킷 경계와 메시지 경계 · 문자 인코딩의 경계 |
+| 10 | [DNS](Chapter%2010.%20-%20DNS/README.md) | 레코드와 캐시 · 이름과 포트의 독립성 |
+| 11 | [NAT와 Port Forwarding](Chapter%2011.%20-%20NAT와%20Port%20Forwarding/README.md) | 연결 추적 · 매핑의 수명 |
+| 12 | [Proxy와 Reverse Proxy](Chapter%2012.%20-%20Proxy와%20Reverse%20Proxy/README.md) | 주소 전달과 신뢰 범위 · 연결 풀 |
+| 13 | [Load Balancing](Chapter%2013.%20-%20Load%20Balancing/README.md) | 균등 분배와 실제 부하 · 세션 고정 |
 
 ## 참고 자료
 

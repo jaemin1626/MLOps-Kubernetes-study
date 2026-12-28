@@ -12,19 +12,19 @@
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [Machine Learning Pipeline](chapter-01/README.md) | 단계를 나누는 기준 · 단계별 자원 차이 |
-| 02 | [Workflow와 DAG](chapter-02/README.md) | 의존성과 병렬성 · 반복과 그래프 |
-| 03 | [Kubeflow Architecture](chapter-03/README.md) | 제어 객체와 데이터의 경로 · 설치 조합의 영향 |
-| 04 | [Kubeflow Pipelines](chapter-04/README.md) | 캐시를 재사용하는 조건 · 입력과 출력의 종류 |
-| 05 | [Kubeflow Trainer](chapter-05/README.md) | 분산 실행의 책임 · 부분 실패 |
-| 06 | [분산 학습의 기본 개념](chapter-06/README.md) | 동기화 비용 · 확장 효율 |
-| 07 | [Data Parallelism](chapter-07/README.md) | 전역 배치 크기 · 표본 수가 다른 작업자 |
-| 08 | [Model Parallelism](chapter-08/README.md) | 나누는 위치의 비용 · 메모리 분산과 연산 분할 |
-| 09 | [Ray와 KubeRay](chapter-09/README.md) | 두 스케줄러의 관계 · 논리 요청과 실제 사용 |
-| 10 | [Hyperparameter Optimization](chapter-10/README.md) | 비교 기준의 안정성 · 여러 목표의 비교 |
-| 11 | [Optuna](chapter-11/README.md) | Sampler와 Pruner · 탐색 이력의 저장 |
-| 12 | [Katib](chapter-12/README.md) | 탐색 실패와 실행 실패 · 대기 시간과 예산 |
-| 13 | [Ray Tune](chapter-13/README.md) | 시도별 자원 예산 · 조기 중단의 비용 |
+| 01 | [Machine Learning Pipeline](Chapter%201.%20-%20Machine%20Learning%20Pipeline/README.md) | 단계를 나누는 기준 · 단계별 자원 차이 |
+| 02 | [Workflow와 DAG](Chapter%202.%20-%20Workflow와%20DAG/README.md) | 의존성과 병렬성 · 반복과 그래프 |
+| 03 | [Kubeflow Architecture](Chapter%203.%20-%20Kubeflow%20Architecture/README.md) | 제어 객체와 데이터의 경로 · 설치 조합의 영향 |
+| 04 | [Kubeflow Pipelines](Chapter%204.%20-%20Kubeflow%20Pipelines/README.md) | 캐시를 재사용하는 조건 · 입력과 출력의 종류 |
+| 05 | [Kubeflow Trainer](Chapter%205.%20-%20Kubeflow%20Trainer/README.md) | 분산 실행의 책임 · 부분 실패 |
+| 06 | [분산 학습의 기본 개념](Chapter%206.%20-%20분산%20학습의%20기본%20개념/README.md) | 동기화 비용 · 확장 효율 |
+| 07 | [Data Parallelism](Chapter%207.%20-%20Data%20Parallelism/README.md) | 전역 배치 크기 · 표본 수가 다른 작업자 |
+| 08 | [Model Parallelism](Chapter%208.%20-%20Model%20Parallelism/README.md) | 나누는 위치의 비용 · 메모리 분산과 연산 분할 |
+| 09 | [Ray와 KubeRay](Chapter%209.%20-%20Ray와%20KubeRay/README.md) | 두 스케줄러의 관계 · 논리 요청과 실제 사용 |
+| 10 | [Hyperparameter Optimization](Chapter%2010.%20-%20Hyperparameter%20Optimization/README.md) | 비교 기준의 안정성 · 여러 목표의 비교 |
+| 11 | [Optuna](Chapter%2011.%20-%20Optuna/README.md) | Sampler와 Pruner · 탐색 이력의 저장 |
+| 12 | [Katib](Chapter%2012.%20-%20Katib/README.md) | 탐색 실패와 실행 실패 · 대기 시간과 예산 |
+| 13 | [Ray Tune](Chapter%2013.%20-%20Ray%20Tune/README.md) | 시도별 자원 예산 · 조기 중단의 비용 |
 
 ## 참고 자료
 

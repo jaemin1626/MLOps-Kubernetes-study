@@ -12,13 +12,13 @@
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [Kubernetes API 확장 방식](chapter-01/README.md) | 저장과 조회의 책임 · 확장 없이 해결하는 범위 |
-| 02 | [Custom Resource](chapter-02/README.md) | 인스턴스의 경계 · 상태 공개 |
-| 03 | [Custom Resource Definition](chapter-03/README.md) | 버전 변경과 기존 객체 · 등록과 실행 |
-| 04 | [Custom Controller](chapter-04/README.md) | 중단 이후의 재처리 · 삭제된 대상 처리 |
-| 05 | [Operator Pattern](chapter-05/README.md) | 삭제 중 외부 자원 정리 · 업그레이드의 단계 |
-| 06 | [Informer와 Watch](chapter-06/README.md) | 캐시와 작업 큐 · 초기 동기화 |
-| 07 | [Helm과 Helm Chart](chapter-07/README.md) | 릴리스와 운영 상태 · Chart와 앱의 버전 |
+| 01 | [Kubernetes API 확장 방식](Chapter%201.%20-%20Kubernetes%20API%20확장%20방식/README.md) | 저장과 조회의 책임 · 확장 없이 해결하는 범위 |
+| 02 | [Custom Resource](Chapter%202.%20-%20Custom%20Resource/README.md) | 인스턴스의 경계 · 상태 공개 |
+| 03 | [Custom Resource Definition](Chapter%203.%20-%20Custom%20Resource%20Definition/README.md) | 버전 변경과 기존 객체 · 등록과 실행 |
+| 04 | [Custom Controller](Chapter%204.%20-%20Custom%20Controller/README.md) | 중단 이후의 재처리 · 삭제된 대상 처리 |
+| 05 | [Operator Pattern](Chapter%205.%20-%20Operator%20Pattern/README.md) | 삭제 중 외부 자원 정리 · 업그레이드의 단계 |
+| 06 | [Informer와 Watch](Chapter%206.%20-%20Informer와%20Watch/README.md) | 캐시와 작업 큐 · 초기 동기화 |
+| 07 | [Helm과 Helm Chart](Chapter%207.%20-%20Helm과%20Helm%20Chart/README.md) | 릴리스와 운영 상태 · Chart와 앱의 버전 |
 
 ## 참고 자료
 
