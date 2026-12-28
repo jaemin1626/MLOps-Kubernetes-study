@@ -27,4 +27,4 @@
 
 ---
 
-[← ClearML Architecture](../Chapter%209.%20-%20ClearML%20Architecture/README.md) · [전체 목차](../../README.md) · [Machine Learning Pipeline →](../../Part%2015.%20-%20ML%20파이프라인과%20분산%20학습/Chapter%201.%20-%20Machine%20Learning%20Pipeline/README.md)
+[← ClearML Architecture](../Chapter%2009.%20-%20ClearML%20Architecture/README.md) · [전체 목차](../../README.md) · [Machine Learning Pipeline →](../../Part%2015.%20-%20ML%20파이프라인과%20분산%20학습/Chapter%2001.%20-%20Machine%20Learning%20Pipeline/README.md)

@@ -24,8 +24,8 @@
 
 많은 후보를 같은 검증 집합으로 고르면 그 집합에 맞춘 선택 편향이 커진다. 최종 평가는 탐색에 사용하지 않은 데이터로 수행한다.
 
-**연관 주제**　[Experiment, Run, Trial](../../Part%2014.%20-%20머신러닝%20실험%20및%20모델%20관리/Chapter%202.%20-%20Experiment,%20Run,%20Trial/README.md)
+**연관 주제**　[Experiment, Run, Trial](../../Part%2014.%20-%20머신러닝%20실험%20및%20모델%20관리/Chapter%2002.%20-%20Experiment,%20Run,%20Trial/README.md)
 
 ---
 
-[← Ray와 KubeRay](../Chapter%209.%20-%20Ray와%20KubeRay/README.md) · [전체 목차](../../README.md) · [Optuna →](../Chapter%2011.%20-%20Optuna/README.md)
+[← Ray와 KubeRay](../Chapter%2009.%20-%20Ray와%20KubeRay/README.md) · [전체 목차](../../README.md) · [Optuna →](../Chapter%2011.%20-%20Optuna/README.md)

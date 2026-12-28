@@ -23,8 +23,8 @@
 
 노트북에는 셀을 실행한 순서가 화면 순서와 다를 수 있다는 특성이 있다. 이미 메모리에 남아 있던 변수를 참조하면 문서만 읽어서는 의존성을 발견하기 어렵다. 새 커널에서 처음부터 실행하는 검증은 이런 숨은 상태를 드러낸다.
 
-**연관 주제**　[PersistentVolumeClaim](../../Part%209.%20-%20Kubernetes%20설정%20및%20스토리지/Chapter%206.%20-%20PersistentVolumeClaim/README.md)
+**연관 주제**　[PersistentVolumeClaim](../../Part%2009.%20-%20Kubernetes%20설정%20및%20스토리지/Chapter%2006.%20-%20PersistentVolumeClaim/README.md)
 
 ---
 
-[← VS Code 기반 원격 개발 환경](../Chapter%209.%20-%20VS%20Code%20기반%20원격%20개발%20환경/README.md) · [전체 목차](../../README.md) · [개발 환경과 학습 환경의 분리 →](../Chapter%2011.%20-%20개발%20환경과%20학습%20환경의%20분리/README.md)
+[← VS Code 기반 원격 개발 환경](../Chapter%2009.%20-%20VS%20Code%20기반%20원격%20개발%20환경/README.md) · [전체 목차](../../README.md) · [개발 환경과 학습 환경의 분리 →](../Chapter%2011.%20-%20개발%20환경과%20학습%20환경의%20분리/README.md)

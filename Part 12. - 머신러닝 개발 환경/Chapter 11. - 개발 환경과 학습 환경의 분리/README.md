@@ -28,8 +28,8 @@
 
 개인 홈의 가상환경은 저장소에 남더라도 기본 이미지의 운영체제와 라이브러리 호환성에 영향을 받는다. 환경 정의와 기반 이미지 버전도 보존해야 한다.
 
-**연관 주제**　[Artifact와 Checkpoint](../../Part%2014.%20-%20머신러닝%20실험%20및%20모델%20관리/Chapter%204.%20-%20Artifact와%20Checkpoint/README.md)
+**연관 주제**　[Artifact와 Checkpoint](../../Part%2014.%20-%20머신러닝%20실험%20및%20모델%20관리/Chapter%2004.%20-%20Artifact와%20Checkpoint/README.md)
 
 ---
 
-[← 개인 Workspace와 영구 저장소](../Chapter%2010.%20-%20개인%20Workspace와%20영구%20저장소/README.md) · [전체 목차](../../README.md) · [Kubernetes API 확장 방식 →](../../Part%2013.%20-%20Kubernetes%20확장%20구조/Chapter%201.%20-%20Kubernetes%20API%20확장%20방식/README.md)
+[← 개인 Workspace와 영구 저장소](../Chapter%2010.%20-%20개인%20Workspace와%20영구%20저장소/README.md) · [전체 목차](../../README.md) · [Kubernetes API 확장 방식 →](../../Part%2013.%20-%20Kubernetes%20확장%20구조/Chapter%2001.%20-%20Kubernetes%20API%20확장%20방식/README.md)

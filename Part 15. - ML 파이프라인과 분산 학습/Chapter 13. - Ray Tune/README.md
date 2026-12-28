@@ -20,4 +20,4 @@ Ray Tune은 여러 학습 시도를 실행하고 자원 사용과 진행 상태�
 
 ---
 
-[← Katib](../Chapter%2012.%20-%20Katib/README.md) · [전체 목차](../../README.md) · [Model Serving →](../../Part%2016.%20-%20모델%20배포%20및%20운영/Chapter%201.%20-%20Model%20Serving/README.md)
+[← Katib](../Chapter%2012.%20-%20Katib/README.md) · [전체 목차](../../README.md) · [Model Serving →](../../Part%2016.%20-%20모델%20배포%20및%20운영/Chapter%2001.%20-%20Model%20Serving/README.md)

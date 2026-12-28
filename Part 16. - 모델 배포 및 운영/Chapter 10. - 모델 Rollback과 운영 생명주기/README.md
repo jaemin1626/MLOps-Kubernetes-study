@@ -19,8 +19,8 @@
 
 이전 이미지와 가중치의 접근 권한이 만료되거나 신규 노드와 호환되지 않을 수 있다. 실제 복구 경로로 이전 버전을 준비해 첫 정상 응답까지의 시간을 측정한다.
 
-**연관 주제**　[Model Lineage](../../Part%2014.%20-%20머신러닝%20실험%20및%20모델%20관리/Chapter%207.%20-%20Model%20Lineage/README.md)
+**연관 주제**　[Model Lineage](../../Part%2014.%20-%20머신러닝%20실험%20및%20모델%20관리/Chapter%2007.%20-%20Model%20Lineage/README.md)
 
 ---
 
-[← Continuous Training](../Chapter%209.%20-%20Continuous%20Training/README.md) · [전체 목차](../../README.md) · [보충 · 학습 요청부터 모델 배포까지 →](../Chapter%2011.%20-%20보충%20·%20학습%20요청부터%20모델%20배포까지/README.md)
+[← Continuous Training](../Chapter%2009.%20-%20Continuous%20Training/README.md) · [전체 목차](../../README.md) · [보충 · 학습 요청부터 모델 배포까지 →](../Chapter%2011.%20-%20보충%20·%20학습%20요청부터%20모델%20배포까지/README.md)

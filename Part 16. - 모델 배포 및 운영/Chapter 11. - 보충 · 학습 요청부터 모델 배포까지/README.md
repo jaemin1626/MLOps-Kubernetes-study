@@ -25,7 +25,7 @@ API는 요청을 식별하고 Kubernetes는 실행 상태를 제공한다. 실�
 
 모델이 배포된 뒤 발견한 오류에서 출발하면 이 표를 아래에서 위로 읽을 수 있다. 실제 응답 버전을 찾고 변환 전 가중치와 평가 결과, 학습 입력 순으로 범위를 좁힌다.
 
-**연관 주제**　[MLOps의 정의와 필요성](../../Part%201.%20-%20MLOps%20개론/Chapter%204.%20-%20MLOps의%20정의와%20필요성/README.md) · [Job](../../Part%207.%20-%20Kubernetes%20워크로드/Chapter%208.%20-%20Job/README.md)
+**연관 주제**　[MLOps의 정의와 필요성](../../Part%2001.%20-%20MLOps%20개론/Chapter%2004.%20-%20MLOps의%20정의와%20필요성/README.md) · [Job](../../Part%2007.%20-%20Kubernetes%20워크로드/Chapter%2008.%20-%20Job/README.md)
 
 ---
 

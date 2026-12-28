@@ -23,4 +23,4 @@ ResourceClaim은 필요한 장치를 기술하고 Pod는 해당 요청을 참조
 
 ---
 
-[← MIG와 Time-Slicing](../Chapter%209.%20-%20MIG와%20Time-Slicing/README.md) · [전체 목차](../../README.md) · [GPU 자원 예약과 할당 →](../Chapter%2011.%20-%20GPU%20자원%20예약과%20할당/README.md)
+[← MIG와 Time-Slicing](../Chapter%2009.%20-%20MIG와%20Time-Slicing/README.md) · [전체 목차](../../README.md) · [GPU 자원 예약과 할당 →](../Chapter%2011.%20-%20GPU%20자원%20예약과%20할당/README.md)

@@ -27,4 +27,4 @@ Secret은 토큰이나 키 같은 민감 정보를 담는다. 저장 형식의 �
 
 ---
 
-[← Pod Security Standards](../Chapter%209.%20-%20Pod%20Security%20Standards/README.md) · [전체 목차](../../README.md) · [GPU Architecture →](../../Part%2011.%20-%20GPU%20및%20컴퓨팅%20자원%20관리/Chapter%201.%20-%20GPU%20Architecture/README.md)
+[← Pod Security Standards](../Chapter%2009.%20-%20Pod%20Security%20Standards/README.md) · [전체 목차](../../README.md) · [GPU Architecture →](../../Part%2011.%20-%20GPU%20및%20컴퓨팅%20자원%20관리/Chapter%2001.%20-%20GPU%20Architecture/README.md)

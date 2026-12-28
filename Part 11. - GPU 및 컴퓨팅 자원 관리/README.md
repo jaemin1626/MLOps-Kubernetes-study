@@ -12,15 +12,15 @@ GPU 사용률은 짧은 시간의 연산 활동을 나타낸다. 예약은 앞�
 
 | 장 | 주제 | 세부 내용 |
 |---|---|---|
-| 01 | [GPU Architecture](Chapter%201.%20-%20GPU%20Architecture/README.md) | 병렬성이 성능으로 이어지는 조건 · 처리량과 지연 시간 |
-| 02 | [CUDA와 NVIDIA Driver](Chapter%202.%20-%20CUDA와%20NVIDIA%20Driver/README.md) | 버전 표시의 의미 · 실행과 빌드 |
-| 03 | [GPU Memory와 연산 자원](Chapter%203.%20-%20GPU%20Memory와%20연산%20자원/README.md) | 최대 사용량의 결정 요인 · 메모리 절감의 대가 |
-| 04 | [NVIDIA Device Plugin](Chapter%204.%20-%20NVIDIA%20Device%20Plugin/README.md) | 노드 선택 이후 · 건강 상태의 변화 |
-| 05 | [GPU Operator](Chapter%205.%20-%20GPU%20Operator/README.md) | 관리 주체의 경계 · 구성 완료의 판단 |
-| 06 | [Kubernetes GPU Scheduling](Chapter%206.%20-%20Kubernetes%20GPU%20Scheduling/README.md) | 클러스터 총량과 단일 노드의 차이 · 단편화 |
-| 07 | [Node Selector와 Affinity](Chapter%207.%20-%20Node%20Selector와%20Affinity/README.md) | 필수 조건과 선호 조건 · 장치 속성과 노드 속성 |
-| 08 | [Taint와 Toleration](Chapter%208.%20-%20Taint와%20Toleration/README.md) | 효과에 따른 차이 · 권한 정책의 필요성 |
-| 09 | [MIG와 Time-Slicing](Chapter%209.%20-%20MIG와%20Time-Slicing/README.md) | 메모리와 성능의 격리 · 모니터링 해석 |
+| 01 | [GPU Architecture](Chapter%2001.%20-%20GPU%20Architecture/README.md) | 병렬성이 성능으로 이어지는 조건 · 처리량과 지연 시간 |
+| 02 | [CUDA와 NVIDIA Driver](Chapter%2002.%20-%20CUDA와%20NVIDIA%20Driver/README.md) | 버전 표시의 의미 · 실행과 빌드 |
+| 03 | [GPU Memory와 연산 자원](Chapter%2003.%20-%20GPU%20Memory와%20연산%20자원/README.md) | 최대 사용량의 결정 요인 · 메모리 절감의 대가 |
+| 04 | [NVIDIA Device Plugin](Chapter%2004.%20-%20NVIDIA%20Device%20Plugin/README.md) | 노드 선택 이후 · 건강 상태의 변화 |
+| 05 | [GPU Operator](Chapter%2005.%20-%20GPU%20Operator/README.md) | 관리 주체의 경계 · 구성 완료의 판단 |
+| 06 | [Kubernetes GPU Scheduling](Chapter%2006.%20-%20Kubernetes%20GPU%20Scheduling/README.md) | 클러스터 총량과 단일 노드의 차이 · 단편화 |
+| 07 | [Node Selector와 Affinity](Chapter%2007.%20-%20Node%20Selector와%20Affinity/README.md) | 필수 조건과 선호 조건 · 장치 속성과 노드 속성 |
+| 08 | [Taint와 Toleration](Chapter%2008.%20-%20Taint와%20Toleration/README.md) | 효과에 따른 차이 · 권한 정책의 필요성 |
+| 09 | [MIG와 Time-Slicing](Chapter%2009.%20-%20MIG와%20Time-Slicing/README.md) | 메모리와 성능의 격리 · 모니터링 해석 |
 | 10 | [Dynamic Resource Allocation](Chapter%2010.%20-%20Dynamic%20Resource%20Allocation/README.md) | 요청과 소비의 분리 · 장치 준비의 시점 |
 | 11 | [GPU 자원 예약과 할당](Chapter%2011.%20-%20GPU%20자원%20예약과%20할당/README.md) | 적합도보다 먼저 검사할 조건 · 예약과 점유의 불일치 |
 | 12 | [GPU 모니터링과 DCGM](Chapter%2012.%20-%20GPU%20모니터링과%20DCGM/README.md) | 순간값과 누적값 · 누락된 관측값 |
